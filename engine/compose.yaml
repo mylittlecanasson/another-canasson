@@ -1,0 +1,11 @@
+version: '2.3'
+
+services:
+  engine: 
+    build: app 
+    image: canasson/engine-canasson:1.0.0
+    container_name: engine-canasson
+    volumes:
+      - /home/pi/another-canasson/engine/app:/app
+      #- /home/pi/another-canasson/data_test:/app/data_test
+      #- /home/pi/another-canasson/data_test:/app/data_test

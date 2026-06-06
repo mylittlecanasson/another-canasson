@@ -1,0 +1,12 @@
+version: '2.3'
+
+services:
+  web: 
+    build: app 
+    image: canasson/web-canasson:1.0.0
+    container_name: web-canasson
+    volumes:
+      - /home/pi/another-canasson/data_test:/app/static
+
+    ports: 
+      - '443:5000'

@@ -1,0 +1,7 @@
+- ['discipline'] == 'PLAT'<br>
+- ['nombreDeclaresPartants'] >= 8 and ['nombreDeclaresPartants'] <= 12<br>
+- ['distance'] >= 1500 and ['distance'] <= 2100<br>
+- The most valuable horse from all circuits and hypodrome is played<br>
+- Correlation >= Corr['nom'].value<br>
+- Based on 1st,2nd and 3rd place<br>
+- 60 learning days<br>
